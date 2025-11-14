@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Hello World App"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Entry Ability Description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Hello World"
+    }
+  ]
+}
